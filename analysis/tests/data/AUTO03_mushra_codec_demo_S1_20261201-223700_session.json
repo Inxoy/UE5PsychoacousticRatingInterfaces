@@ -1,0 +1,245 @@
+{
+	"format": "psyrate-session/1",
+	"experiment": "mushra_codec_demo",
+	"participant": "AUTO03",
+	"session": 1,
+	"seed": 1850220100,
+	"seed_spec": "participant_session",
+	"auto_respond": true,
+	"status": "completed",
+	"completed": true,
+	"start_utc": "2026-12-01T21:37:00.492Z",
+	"end_utc": "2026-12-01T21:37:25.651Z",
+	"plugin_version": "0.1.0",
+	"engine_version": "5.8.2-56702186+++UE5+Release-5.8",
+	"git_hash": "f317f45a81a65833ffaf46de90a97805e77cfae5",
+	"hmd": "desktop (no HMD)",
+	"audio_backend": "osc",
+	"config_path": "D:/UE5PsychoacousticRatingInterfaces/Experiments/demo_mushra.json",
+	"time_base": "t_* columns are milliseconds since experiment_start (monotonic clock)",
+	"condition_keys": [
+		"item",
+		"codec"
+	],
+	"trial_order": [
+		{
+			"trial_index": 1,
+			"block": "main",
+			"index_in_block": 1,
+			"repetition": 1,
+			"trial_id": "speech",
+			"training": false,
+			"mushra_letters":
+			{
+				"A": "speech_codecB",
+				"B": "speech_lp70",
+				"C": "speech_lp35",
+				"D": "speech_ref",
+				"E": "speech_codecA"
+			}
+		},
+		{
+			"trial_index": 2,
+			"block": "main",
+			"index_in_block": 2,
+			"repetition": 1,
+			"trial_id": "castanets",
+			"training": false,
+			"mushra_letters":
+			{
+				"A": "castanets_codecA",
+				"B": "castanets_lp70",
+				"C": "castanets_lp35",
+				"D": "castanets_codecB",
+				"E": "castanets_ref"
+			}
+		}
+	],
+	"config":
+	{
+		"experiment": "mushra_codec_demo",
+		"description": "ITU-R BS.1534 style MUSHRA over OSC: hidden reference + anchors, open reference, per-trial letter shuffling.",
+		"seed": "participant_session",
+		"audioBackend":
+		{
+			"type": "osc",
+			"host": "127.0.0.1",
+			"port": 9000,
+			"listenPort": 9001,
+			"headPose":
+			{
+				"enabled": true,
+				"rateHz": 60
+			}
+		},
+		"stimuli":
+		{
+			"castanets_ref":
+			{
+				"duration": 5
+			},
+			"castanets_lp35":
+			{
+				"duration": 5
+			},
+			"castanets_lp70":
+			{
+				"duration": 5
+			},
+			"castanets_codecA":
+			{
+				"duration": 5
+			},
+			"castanets_codecB":
+			{
+				"duration": 5
+			},
+			"speech_ref":
+			{
+				"duration": 6
+			},
+			"speech_lp35":
+			{
+				"duration": 6
+			},
+			"speech_lp70":
+			{
+				"duration": 6
+			},
+			"speech_codecA":
+			{
+				"duration": 6
+			},
+			"speech_codecB":
+			{
+				"duration": 6
+			}
+		},
+		"presentation":
+		{
+			"autoPlay": false,
+			"mustListen": true,
+			"panelDistance": 110
+		},
+		"output":
+		{
+			"logPose": false
+		},
+		"scales":
+		{
+			"mushra":
+			{
+				"type": "mushra",
+				"prompt": "Rate the basic audio quality of each condition compared to the reference.",
+				"min": 0,
+				"max": 100
+			}
+		},
+		"blocks": [
+			{
+				"id": "main",
+				"randomize": true,
+				"trials": [
+					{
+						"id": "castanets",
+						"scale": "mushra",
+						"reference": "castanets_ref",
+						"conditions":
+						{
+							"item": "castanets"
+						},
+						"stimuli": [
+							{
+								"stimulus": "castanets_ref",
+								"role": "reference",
+								"conditions":
+								{
+									"codec": "ref"
+								}
+							},
+							{
+								"stimulus": "castanets_lp35",
+								"role": "anchor",
+								"conditions":
+								{
+									"codec": "lp35"
+								}
+							},
+							{
+								"stimulus": "castanets_lp70",
+								"role": "anchor",
+								"conditions":
+								{
+									"codec": "lp70"
+								}
+							},
+							{
+								"stimulus": "castanets_codecA",
+								"conditions":
+								{
+									"codec": "A"
+								}
+							},
+							{
+								"stimulus": "castanets_codecB",
+								"conditions":
+								{
+									"codec": "B"
+								}
+							}
+						]
+					},
+					{
+						"id": "speech",
+						"scale": "mushra",
+						"reference": "speech_ref",
+						"conditions":
+						{
+							"item": "speech"
+						},
+						"stimuli": [
+							{
+								"stimulus": "speech_ref",
+								"role": "reference",
+								"conditions":
+								{
+									"codec": "ref"
+								}
+							},
+							{
+								"stimulus": "speech_lp35",
+								"role": "anchor",
+								"conditions":
+								{
+									"codec": "lp35"
+								}
+							},
+							{
+								"stimulus": "speech_lp70",
+								"role": "anchor",
+								"conditions":
+								{
+									"codec": "lp70"
+								}
+							},
+							{
+								"stimulus": "speech_codecA",
+								"conditions":
+								{
+									"codec": "A"
+								}
+							},
+							{
+								"stimulus": "speech_codecB",
+								"conditions":
+								{
+									"codec": "B"
+								}
+							}
+						]
+					}
+				]
+			}
+		]
+	}
+}

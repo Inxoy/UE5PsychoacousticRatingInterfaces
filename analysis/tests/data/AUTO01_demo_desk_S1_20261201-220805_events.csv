@@ -1,0 +1,69 @@
+participant,session,t_ms,block,trial_index,event,detail
+AUTO01,1,0.018,,,experiment_start,demo_desk seed=1766452805 trials=9
+AUTO01,1,0.029,training,,screen,Intro
+AUTO01,1,1672.618,training,,continue,
+AUTO01,1,1672.652,training,,screen,BlockIntro
+AUTO01,1,1683.631,training,,continue,
+AUTO01,1,1683.675,training,1,trial_start,train_01 rep=1
+AUTO01,1,1684.375,training,1,play,Play train_01
+AUTO01,1,1684.383,training,1,stim_on,train_01
+AUTO01,1,1773.776,training,1,stim_off,train_01 completed
+AUTO01,1,1823.973,training,1,first_touch,plaus=74.3008
+AUTO01,1,1823.983,training,1,submit,
+AUTO01,1,1829.555,main,,screen,BlockIntro
+AUTO01,1,1873.974,main,,continue,
+AUTO01,1,1873.995,main,2,trial_start,room_B_hrtf1_acr rep=2
+AUTO01,1,1874.778,main,2,play,Play room_B_hrtf1
+AUTO01,1,1874.790,main,2,stim_on,room_B_hrtf1
+AUTO01,1,1974.384,main,2,stim_off,room_B_hrtf1 completed
+AUTO01,1,2024.744,main,2,first_touch,acr=4
+AUTO01,1,2024.759,main,2,submit,
+AUTO01,1,2030.574,main,3,trial_start,room_B_hrtf2_saqi rep=1
+AUTO01,1,2031.397,main,3,play,Play room_B_hrtf2
+AUTO01,1,2031.405,main,3,stim_on,room_B_hrtf2
+AUTO01,1,2125.070,main,3,stim_off,room_B_hrtf2 completed
+AUTO01,1,2125.517,main,3,first_touch,tone_color=-2.4995
+AUTO01,1,2125.526,main,3,first_touch,source_width=1.1267
+AUTO01,1,2125.533,main,3,first_touch,distance=0.9644
+AUTO01,1,2125.537,main,3,submit,
+AUTO01,1,2132.253,main,4,trial_start,room_A_hrtf1 rep=2
+AUTO01,1,2132.853,main,4,play,Play room_A_hrtf1
+AUTO01,1,2132.861,main,4,stim_on,room_A_hrtf1
+AUTO01,1,2225.495,main,4,stim_off,room_A_hrtf1 completed
+AUTO01,1,2225.903,main,4,first_touch,plaus=73.5332
+AUTO01,1,2225.909,main,4,submit,
+AUTO01,1,2231.812,main,5,trial_start,room_B_hrtf1_acr rep=1
+AUTO01,1,2232.665,main,5,play,Play room_B_hrtf1
+AUTO01,1,2232.673,main,5,stim_on,room_B_hrtf1
+AUTO01,1,2325.933,main,5,stim_off,room_B_hrtf1 completed
+AUTO01,1,2326.335,main,5,first_touch,acr=3
+AUTO01,1,2326.343,main,5,submit,
+AUTO01,1,2332.026,main,,screen,Pause
+AUTO01,1,2376.615,main,,continue,
+AUTO01,1,2376.638,main,6,trial_start,room_A_hrtf2 rep=1
+AUTO01,1,2377.117,main,6,play,Play room_A_hrtf2
+AUTO01,1,2377.124,main,6,stim_on,room_A_hrtf2
+AUTO01,1,2477.012,main,6,stim_off,room_A_hrtf2 completed
+AUTO01,1,2477.644,main,6,first_touch,plaus=24.6573
+AUTO01,1,2477.652,main,6,submit,
+AUTO01,1,2484.195,main,7,trial_start,room_B_hrtf2_saqi rep=2
+AUTO01,1,2485.083,main,7,play,Play room_B_hrtf2
+AUTO01,1,2485.094,main,7,stim_on,room_B_hrtf2
+AUTO01,1,2578.047,main,7,stim_off,room_B_hrtf2 completed
+AUTO01,1,2628.086,main,7,first_touch,tone_color=-2.2271
+AUTO01,1,2628.096,main,7,first_touch,source_width=1.4404
+AUTO01,1,2628.101,main,7,first_touch,distance=1.4844
+AUTO01,1,2628.105,main,7,submit,
+AUTO01,1,2634.323,main,8,trial_start,room_A_hrtf1 rep=1
+AUTO01,1,2635.048,main,8,play,Play room_A_hrtf1
+AUTO01,1,2635.057,main,8,stim_on,room_A_hrtf1
+AUTO01,1,2728.333,main,8,stim_off,room_A_hrtf1 completed
+AUTO01,1,2778.466,main,8,first_touch,plaus=50.108
+AUTO01,1,2778.476,main,8,submit,
+AUTO01,1,2784.999,main,9,trial_start,room_A_hrtf2 rep=2
+AUTO01,1,2785.596,main,9,play,Play room_A_hrtf2
+AUTO01,1,2785.604,main,9,stim_on,room_A_hrtf2
+AUTO01,1,2879.545,main,9,stim_off,room_A_hrtf2 completed
+AUTO01,1,2929.538,main,9,first_touch,plaus=30.6171
+AUTO01,1,2929.550,main,9,submit,
+AUTO01,1,2935.432,,,experiment_end,

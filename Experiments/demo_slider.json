@@ -1,0 +1,32 @@
+{
+  "experiment": "demo_desk",
+  "description": "Runs without any audio renderer (silent 'null' backend) - for piloting the UI and data pipeline.",
+  "seed": "participant",
+  "audioBackend": { "type": "null", "defaultDuration": 2.0 },
+  "output": { "dir": "Saved/PsyRate", "logPose": true, "poseRateHz": 30 },
+  "presentation": {
+    "introText": "Welcome!\nYou will hear short sounds and rate them.\nPoint at the panel and pull the trigger to interact.",
+    "pauseEvery": 4,
+    "maxPlays": 3
+  },
+  "scales": {
+    "plaus": { "type": "slider", "prompt": "How plausible was the sound?", "min": 0, "max": 100,
+               "labels": ["implausible", "plausible"], "showValue": false },
+    "acr":   { "type": "likert", "prompt": "Overall quality", "labels": ["Bad", "Poor", "Fair", "Good", "Excellent"] },
+    "saqi":  { "type": "multiAttribute", "prompt": "Compared to your expectation, the sound was ...", "min": -3, "max": 3,
+               "attributes": [
+                 { "id": "tone_color", "title": "Tone color", "left": "darker", "right": "brighter" },
+                 { "id": "source_width", "title": "Source width", "left": "smaller", "right": "larger" },
+                 { "id": "distance", "title": "Distance", "left": "closer", "right": "more distant" } ] }
+  },
+  "blocks": [
+    { "id": "training", "introText": "Training: get used to the interface.", "trials": [
+        { "stimulus": "train_01", "scale": "plaus" } ] },
+    { "id": "main", "randomize": true, "repetitions": 2, "introText": "Main part.", "trials": [
+        { "stimulus": "room_A_hrtf1", "scale": "plaus", "conditions": { "room": "A", "hrtf": 1 } },
+        { "stimulus": "room_A_hrtf2", "scale": "plaus", "conditions": { "room": "A", "hrtf": 2 } },
+        { "id": "room_B_hrtf1_acr", "stimulus": "room_B_hrtf1", "scale": "acr", "conditions": { "room": "B", "hrtf": 1 } },
+        { "id": "room_B_hrtf2_saqi", "stimulus": "room_B_hrtf2", "scale": "saqi", "conditions": { "room": "B", "hrtf": 2 } }
+    ] }
+  ]
+}

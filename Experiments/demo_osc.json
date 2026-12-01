@@ -1,0 +1,41 @@
+{
+  "experiment": "reverb_plausibility_pilot",
+  "description": "External renderer over OSC (try tools/mock_renderer.py). Head orientation is streamed for head-tracked binaural rendering.",
+  "seed": "participant",
+  "audioBackend": {
+    "type": "osc",
+    "host": "127.0.0.1",
+    "port": 9000,
+    "listenPort": 9001,
+    "addresses": { "play": "/psy/play", "stop": "/psy/stop", "prepare": "/psy/prepare", "trial": "/psy/trial",
+                   "started": "/psy/started", "finished": "/psy/finished" },
+    "headPose": { "enabled": true, "rateHz": 90, "address": "/psy/listener/orientation", "format": "ypr",
+                  "positionAddress": "/psy/listener/position", "invertYaw": false }
+  },
+  "stimuli": {
+    "train_01":     { "duration": 3.0 },
+    "room_A_hrtf1": { "duration": 4.0 },
+    "room_A_hrtf2": { "duration": 4.0 },
+    "room_B_hrtf1": { "duration": 4.0 },
+    "room_B_hrtf2": { "duration": 4.0 }
+  },
+  "output": { "dir": "Saved/PsyRate", "logPose": true, "poseRateHz": 60 },
+  "presentation": { "pauseEvery": 10, "maxPlays": -1, "mustListen": true },
+  "scales": {
+    "plaus": { "type": "slider", "prompt": "Was the sound coming from a real loudspeaker in this room?", "min": 0, "max": 100,
+               "labels": ["certainly not", "certainly"] },
+    "saqi":  { "type": "multiAttribute", "min": -3, "max": 3, "attributes": [
+                 { "id": "tone_color", "title": "Tone color", "left": "darker", "right": "brighter" },
+                 { "id": "source_width", "title": "Source width", "left": "smaller", "right": "larger" } ] }
+  },
+  "blocks": [
+    { "id": "training", "trials": [ { "stimulus": "train_01", "scale": "plaus" } ], "randomize": false },
+    { "id": "main", "randomize": true, "repetitions": 2,
+      "trials": [
+        { "id": "A1_plaus", "stimulus": "room_A_hrtf1", "scale": "plaus", "conditions": { "room": "A", "hrtf": 1 } },
+        { "id": "A2_plaus", "stimulus": "room_A_hrtf2", "scale": "plaus", "conditions": { "room": "A", "hrtf": 2 } },
+        { "id": "A1_saqi", "stimulus": "room_A_hrtf1", "scale": "saqi", "conditions": { "room": "A", "hrtf": 1 } },
+        { "id": "A2_saqi", "stimulus": "room_A_hrtf2", "scale": "saqi", "conditions": { "room": "A", "hrtf": 2 } }
+      ] }
+  ]
+}

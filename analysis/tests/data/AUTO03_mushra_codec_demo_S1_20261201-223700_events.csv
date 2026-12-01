@@ -1,0 +1,79 @@
+participant,session,t_ms,block,trial_index,event,detail
+AUTO03,1,0.009,,,experiment_start,mushra_codec_demo seed=1850220100 trials=2
+AUTO03,1,0.024,main,,screen,Intro
+AUTO03,1,711.045,main,,continue,
+AUTO03,1,711.087,main,1,trial_start,speech rep=1
+AUTO03,1,759.215,main,1,play,Reference speech_ref
+AUTO03,1,759.317,main,1,stim_on,speech_ref
+AUTO03,1,760.212,,,renderer_started,speech_ref
+AUTO03,1,2766.408,,,renderer_finished,speech_ref
+AUTO03,1,2766.430,main,1,stim_off,speech_ref completed
+AUTO03,1,2778.751,main,1,play,A speech_codecB
+AUTO03,1,2778.869,main,1,stim_on,speech_codecB
+AUTO03,1,2779.902,,,renderer_started,speech_codecB
+AUTO03,1,4791.369,,,renderer_finished,speech_codecB
+AUTO03,1,4791.395,main,1,stim_off,speech_codecB completed
+AUTO03,1,4801.736,main,1,play,B speech_lp70
+AUTO03,1,4801.842,main,1,stim_on,speech_lp70
+AUTO03,1,4802.858,,,renderer_started,speech_lp70
+AUTO03,1,6808.292,,,renderer_finished,speech_lp70
+AUTO03,1,6808.326,main,1,stim_off,speech_lp70 completed
+AUTO03,1,6825.285,main,1,play,C speech_lp35
+AUTO03,1,6825.426,main,1,stim_on,speech_lp35
+AUTO03,1,6826.908,,,renderer_started,speech_lp35
+AUTO03,1,8833.462,,,renderer_finished,speech_lp35
+AUTO03,1,8833.488,main,1,stim_off,speech_lp35 completed
+AUTO03,1,8844.153,main,1,play,D speech_ref
+AUTO03,1,8844.279,main,1,stim_on,speech_ref
+AUTO03,1,8844.844,,,renderer_started,speech_ref
+AUTO03,1,10859.519,,,renderer_finished,speech_ref
+AUTO03,1,10859.548,main,1,stim_off,speech_ref completed
+AUTO03,1,10872.938,main,1,play,E speech_codecA
+AUTO03,1,10873.094,main,1,stim_on,speech_codecA
+AUTO03,1,10874.725,,,renderer_started,speech_codecA
+AUTO03,1,12885.110,,,renderer_finished,speech_codecA
+AUTO03,1,12885.139,main,1,stim_off,speech_codecA completed
+AUTO03,1,12915.362,main,1,first_touch,A=35.8921
+AUTO03,1,12915.383,main,1,first_touch,B=14.1387
+AUTO03,1,12915.393,main,1,first_touch,C=9.3268
+AUTO03,1,12915.405,main,1,first_touch,D=92.8499
+AUTO03,1,12915.416,main,1,first_touch,E=89.1855
+AUTO03,1,12915.423,main,1,submit,
+AUTO03,1,12932.632,main,2,trial_start,castanets rep=1
+AUTO03,1,12967.541,main,2,play,Reference castanets_ref
+AUTO03,1,12967.692,main,2,stim_on,castanets_ref
+AUTO03,1,12969.667,,,renderer_started,castanets_ref
+AUTO03,1,14985.850,,,renderer_finished,castanets_ref
+AUTO03,1,14985.912,main,2,stim_off,castanets_ref completed
+AUTO03,1,15010.726,main,2,play,A castanets_codecA
+AUTO03,1,15010.849,main,2,stim_on,castanets_codecA
+AUTO03,1,15012.682,,,renderer_started,castanets_codecA
+AUTO03,1,17027.833,,,renderer_finished,castanets_codecA
+AUTO03,1,17027.860,main,2,stim_off,castanets_codecA completed
+AUTO03,1,17034.580,main,2,play,B castanets_lp70
+AUTO03,1,17034.720,main,2,stim_on,castanets_lp70
+AUTO03,1,17036.242,,,renderer_started,castanets_lp70
+AUTO03,1,19045.169,,,renderer_finished,castanets_lp70
+AUTO03,1,19045.202,main,2,stim_off,castanets_lp70 completed
+AUTO03,1,19066.973,main,2,play,C castanets_lp35
+AUTO03,1,19067.126,main,2,stim_on,castanets_lp35
+AUTO03,1,19069.445,,,renderer_started,castanets_lp35
+AUTO03,1,21076.588,,,renderer_finished,castanets_lp35
+AUTO03,1,21076.638,main,2,stim_off,castanets_lp35 completed
+AUTO03,1,21086.440,main,2,play,D castanets_codecB
+AUTO03,1,21086.597,main,2,stim_on,castanets_codecB
+AUTO03,1,21087.935,,,renderer_started,castanets_codecB
+AUTO03,1,23095.707,,,renderer_finished,castanets_codecB
+AUTO03,1,23095.734,main,2,stim_off,castanets_codecB completed
+AUTO03,1,23110.324,main,2,play,E castanets_ref
+AUTO03,1,23110.489,main,2,stim_on,castanets_ref
+AUTO03,1,23111.833,,,renderer_started,castanets_ref
+AUTO03,1,25122.444,,,renderer_finished,castanets_ref
+AUTO03,1,25122.474,main,2,stim_off,castanets_ref completed
+AUTO03,1,25138.324,main,2,first_touch,A=29.2582
+AUTO03,1,25138.344,main,2,first_touch,B=27.0949
+AUTO03,1,25138.353,main,2,first_touch,C=21.9895
+AUTO03,1,25138.363,main,2,first_touch,D=78.6736
+AUTO03,1,25138.372,main,2,first_touch,E=95.7612
+AUTO03,1,25138.380,main,2,submit,
+AUTO03,1,25146.677,,,experiment_end,

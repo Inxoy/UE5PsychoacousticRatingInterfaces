@@ -1,0 +1,233 @@
+{
+	"format": "psyrate-session/1",
+	"experiment": "demo_desk",
+	"participant": "AUTO01",
+	"session": 1,
+	"seed": 1766452805,
+	"seed_spec": "participant",
+	"auto_respond": true,
+	"status": "completed",
+	"completed": true,
+	"start_utc": "2026-12-01T21:08:05.392Z",
+	"end_utc": "2026-12-01T21:08:08.360Z",
+	"plugin_version": "0.1.0",
+	"engine_version": "5.8.2-56702186+++UE5+Release-5.8",
+	"git_hash": "f317f45a81a65833ffaf46de90a97805e77cfae5",
+	"hmd": "desktop (no HMD)",
+	"audio_backend": "null",
+	"config_path": "D:/UE5PsychoacousticRatingInterfaces/Experiments/demo_slider.json",
+	"time_base": "t_* columns are milliseconds since experiment_start (monotonic clock)",
+	"condition_keys": [
+		"room",
+		"hrtf"
+	],
+	"trial_order": [
+		{
+			"trial_index": 1,
+			"block": "training",
+			"index_in_block": 1,
+			"repetition": 1,
+			"trial_id": "train_01",
+			"training": true
+		},
+		{
+			"trial_index": 2,
+			"block": "main",
+			"index_in_block": 1,
+			"repetition": 2,
+			"trial_id": "room_B_hrtf1_acr",
+			"training": false
+		},
+		{
+			"trial_index": 3,
+			"block": "main",
+			"index_in_block": 2,
+			"repetition": 1,
+			"trial_id": "room_B_hrtf2_saqi",
+			"training": false
+		},
+		{
+			"trial_index": 4,
+			"block": "main",
+			"index_in_block": 3,
+			"repetition": 2,
+			"trial_id": "room_A_hrtf1",
+			"training": false
+		},
+		{
+			"trial_index": 5,
+			"block": "main",
+			"index_in_block": 4,
+			"repetition": 1,
+			"trial_id": "room_B_hrtf1_acr",
+			"training": false
+		},
+		{
+			"trial_index": 6,
+			"block": "main",
+			"index_in_block": 5,
+			"repetition": 1,
+			"trial_id": "room_A_hrtf2",
+			"training": false
+		},
+		{
+			"trial_index": 7,
+			"block": "main",
+			"index_in_block": 6,
+			"repetition": 2,
+			"trial_id": "room_B_hrtf2_saqi",
+			"training": false
+		},
+		{
+			"trial_index": 8,
+			"block": "main",
+			"index_in_block": 7,
+			"repetition": 1,
+			"trial_id": "room_A_hrtf1",
+			"training": false
+		},
+		{
+			"trial_index": 9,
+			"block": "main",
+			"index_in_block": 8,
+			"repetition": 2,
+			"trial_id": "room_A_hrtf2",
+			"training": false
+		}
+	],
+	"config":
+	{
+		"experiment": "demo_desk",
+		"description": "Runs without any audio renderer (silent 'null' backend) - for piloting the UI and data pipeline.",
+		"seed": "participant",
+		"audioBackend":
+		{
+			"type": "null",
+			"defaultDuration": 2
+		},
+		"output":
+		{
+			"dir": "Saved/PsyRate",
+			"logPose": true,
+			"poseRateHz": 30
+		},
+		"presentation":
+		{
+			"introText": "Welcome!\nYou will hear short sounds and rate them.\nPoint at the panel and pull the trigger to interact.",
+			"pauseEvery": 4,
+			"maxPlays": 3
+		},
+		"scales":
+		{
+			"plaus":
+			{
+				"type": "slider",
+				"prompt": "How plausible was the sound?",
+				"min": 0,
+				"max": 100,
+				"labels": [
+					"implausible",
+					"plausible"
+				],
+				"showValue": false
+			},
+			"acr":
+			{
+				"type": "likert",
+				"prompt": "Overall quality",
+				"labels": [
+					"Bad",
+					"Poor",
+					"Fair",
+					"Good",
+					"Excellent"
+				]
+			},
+			"saqi":
+			{
+				"type": "multiAttribute",
+				"prompt": "Compared to your expectation, the sound was ...",
+				"min": -3,
+				"max": 3,
+				"attributes": [
+					{
+						"id": "tone_color",
+						"title": "Tone color",
+						"left": "darker",
+						"right": "brighter"
+					},
+					{
+						"id": "source_width",
+						"title": "Source width",
+						"left": "smaller",
+						"right": "larger"
+					},
+					{
+						"id": "distance",
+						"title": "Distance",
+						"left": "closer",
+						"right": "more distant"
+					}
+				]
+			}
+		},
+		"blocks": [
+			{
+				"id": "training",
+				"introText": "Training: get used to the interface.",
+				"trials": [
+					{
+						"stimulus": "train_01",
+						"scale": "plaus"
+					}
+				]
+			},
+			{
+				"id": "main",
+				"randomize": true,
+				"repetitions": 2,
+				"introText": "Main part.",
+				"trials": [
+					{
+						"stimulus": "room_A_hrtf1",
+						"scale": "plaus",
+						"conditions":
+						{
+							"room": "A",
+							"hrtf": 1
+						}
+					},
+					{
+						"stimulus": "room_A_hrtf2",
+						"scale": "plaus",
+						"conditions":
+						{
+							"room": "A",
+							"hrtf": 2
+						}
+					},
+					{
+						"id": "room_B_hrtf1_acr",
+						"stimulus": "room_B_hrtf1",
+						"scale": "acr",
+						"conditions":
+						{
+							"room": "B",
+							"hrtf": 1
+						}
+					},
+					{
+						"id": "room_B_hrtf2_saqi",
+						"stimulus": "room_B_hrtf2",
+						"scale": "saqi",
+						"conditions":
+						{
+							"room": "B",
+							"hrtf": 2
+						}
+					}
+				]
+			}
+		]
+	}
+}

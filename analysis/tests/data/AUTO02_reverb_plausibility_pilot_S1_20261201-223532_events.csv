@@ -1,0 +1,83 @@
+participant,session,t_ms,block,trial_index,event,detail
+AUTO02,1,0.022,,,experiment_start,reverb_plausibility_pilot seed=2080129451 trials=9
+AUTO02,1,0.039,training,,screen,Intro
+AUTO02,1,751.412,training,,continue,
+AUTO02,1,751.457,training,1,trial_start,train_01 rep=1
+AUTO02,1,752.312,training,1,play,Play train_01
+AUTO02,1,752.371,training,1,stim_on,train_01
+AUTO02,1,753.713,,,renderer_started,train_01
+AUTO02,1,3765.033,,,renderer_finished,train_01
+AUTO02,1,3765.059,training,1,stim_off,train_01 completed
+AUTO02,1,3803.560,training,1,first_touch,plaus=25.9578
+AUTO02,1,3803.574,training,1,submit,
+AUTO02,1,3812.490,main,,screen,Pause
+AUTO02,1,3854.539,main,,continue,
+AUTO02,1,3854.569,main,2,trial_start,A1_plaus rep=1
+AUTO02,1,3855.403,main,2,play,Play room_A_hrtf1
+AUTO02,1,3855.472,main,2,stim_on,room_A_hrtf1
+AUTO02,1,3857.527,,,renderer_started,room_A_hrtf1
+AUTO02,1,7869.047,,,renderer_finished,room_A_hrtf1
+AUTO02,1,7869.062,main,2,stim_off,room_A_hrtf1 completed
+AUTO02,1,7901.136,main,2,first_touch,plaus=19.7824
+AUTO02,1,7901.151,main,2,submit,
+AUTO02,1,7918.520,main,3,trial_start,A1_saqi rep=2
+AUTO02,1,7919.457,main,3,play,Play room_A_hrtf1
+AUTO02,1,7919.502,main,3,stim_on,room_A_hrtf1
+AUTO02,1,7922.350,,,renderer_started,room_A_hrtf1
+AUTO02,1,11936.221,,,renderer_finished,room_A_hrtf1
+AUTO02,1,11936.239,main,3,stim_off,room_A_hrtf1 completed
+AUTO02,1,11942.272,main,3,first_touch,tone_color=1.7881
+AUTO02,1,11942.287,main,3,first_touch,source_width=1.2032
+AUTO02,1,11942.294,main,3,submit,
+AUTO02,1,11959.046,main,4,trial_start,A2_plaus rep=2
+AUTO02,1,11959.829,main,4,play,Play room_A_hrtf2
+AUTO02,1,11959.876,main,4,stim_on,room_A_hrtf2
+AUTO02,1,11961.312,,,renderer_started,room_A_hrtf2
+AUTO02,1,15963.429,,,renderer_finished,room_A_hrtf2
+AUTO02,1,15963.449,main,4,stim_off,room_A_hrtf2 completed
+AUTO02,1,15990.269,main,4,first_touch,plaus=55.8558
+AUTO02,1,15990.280,main,4,submit,
+AUTO02,1,16011.165,main,5,trial_start,A1_saqi rep=1
+AUTO02,1,16012.185,main,5,play,Play room_A_hrtf1
+AUTO02,1,16012.245,main,5,stim_on,room_A_hrtf1
+AUTO02,1,16013.519,,,renderer_started,room_A_hrtf1
+AUTO02,1,20022.449,,,renderer_finished,room_A_hrtf1
+AUTO02,1,20022.470,main,5,stim_off,room_A_hrtf1 completed
+AUTO02,1,20040.504,main,5,first_touch,tone_color=2.4472
+AUTO02,1,20040.514,main,5,first_touch,source_width=0.1995
+AUTO02,1,20040.518,main,5,submit,
+AUTO02,1,20061.141,main,6,trial_start,A2_saqi rep=2
+AUTO02,1,20062.116,main,6,play,Play room_A_hrtf2
+AUTO02,1,20062.163,main,6,stim_on,room_A_hrtf2
+AUTO02,1,20064.091,,,renderer_started,room_A_hrtf2
+AUTO02,1,24068.649,,,renderer_finished,room_A_hrtf2
+AUTO02,1,24068.670,main,6,stim_off,room_A_hrtf2 completed
+AUTO02,1,24086.546,main,6,first_touch,tone_color=-1.0712
+AUTO02,1,24086.558,main,6,first_touch,source_width=1.1953
+AUTO02,1,24086.564,main,6,submit,
+AUTO02,1,24105.659,main,7,trial_start,A1_plaus rep=2
+AUTO02,1,24106.440,main,7,play,Play room_A_hrtf1
+AUTO02,1,24106.493,main,7,stim_on,room_A_hrtf1
+AUTO02,1,24107.868,,,renderer_started,room_A_hrtf1
+AUTO02,1,28110.935,,,renderer_finished,room_A_hrtf1
+AUTO02,1,28110.961,main,7,stim_off,room_A_hrtf1 completed
+AUTO02,1,28122.630,main,7,first_touch,plaus=93.9408
+AUTO02,1,28122.645,main,7,submit,
+AUTO02,1,28171.370,main,8,trial_start,A2_saqi rep=1
+AUTO02,1,28172.649,main,8,play,Play room_A_hrtf2
+AUTO02,1,28172.734,main,8,stim_on,room_A_hrtf2
+AUTO02,1,28174.118,,,renderer_started,room_A_hrtf2
+AUTO02,1,32189.562,,,renderer_finished,room_A_hrtf2
+AUTO02,1,32189.601,main,8,stim_off,room_A_hrtf2 completed
+AUTO02,1,32215.531,main,8,first_touch,tone_color=-1.525
+AUTO02,1,32215.544,main,8,first_touch,source_width=0.4187
+AUTO02,1,32215.550,main,8,submit,
+AUTO02,1,32257.594,main,9,trial_start,A2_plaus rep=1
+AUTO02,1,32258.409,main,9,play,Play room_A_hrtf2
+AUTO02,1,32258.456,main,9,stim_on,room_A_hrtf2
+AUTO02,1,32259.755,,,renderer_started,room_A_hrtf2
+AUTO02,1,36268.450,,,renderer_finished,room_A_hrtf2
+AUTO02,1,36268.480,main,9,stim_off,room_A_hrtf2 completed
+AUTO02,1,36298.637,main,9,first_touch,plaus=79.2849
+AUTO02,1,36298.648,main,9,submit,
+AUTO02,1,36341.405,,,experiment_end,

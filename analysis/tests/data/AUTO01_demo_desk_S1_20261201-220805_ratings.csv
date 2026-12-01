@@ -1,0 +1,14 @@
+participant,session,block,training,trial_index,index_in_block,repetition,trial_id,stimulus,role,position,condition_room,condition_hrtf,scale,scale_type,item,value,value_label,rt_ms,rt_offset_ms,n_plays,n_plays_total,t_trial_on,t_stim_on,t_stim_off,t_response
+AUTO01,1,training,1,1,1,1,train_01,train_01,,,,,plaus,slider,plaus,74.3008,,139.600,50.210,1,1,1683.673,1684.383,1773.773,1823.983
+AUTO01,1,main,0,2,1,2,room_B_hrtf1_acr,room_B_hrtf1,,,B,1,acr,likert,acr,4,Good,149.969,50.377,1,1,1873.994,1874.790,1974.381,2024.759
+AUTO01,1,main,0,3,2,1,room_B_hrtf2_saqi,room_B_hrtf2,,,B,2,saqi,multiAttribute,tone_color,-2.4995,,94.132,0.469,1,1,2030.571,2031.405,2125.068,2125.537
+AUTO01,1,main,0,3,2,1,room_B_hrtf2_saqi,room_B_hrtf2,,,B,2,saqi,multiAttribute,source_width,1.1267,,94.132,0.469,1,1,2030.571,2031.405,2125.068,2125.537
+AUTO01,1,main,0,3,2,1,room_B_hrtf2_saqi,room_B_hrtf2,,,B,2,saqi,multiAttribute,distance,0.9644,,94.132,0.469,1,1,2030.571,2031.405,2125.068,2125.537
+AUTO01,1,main,0,4,3,2,room_A_hrtf1,room_A_hrtf1,,,A,1,plaus,slider,plaus,73.5332,,93.048,0.417,1,1,2132.249,2132.861,2225.492,2225.909
+AUTO01,1,main,0,5,4,1,room_B_hrtf1_acr,room_B_hrtf1,,,B,1,acr,likert,acr,3,Fair,93.670,0.411,1,1,2231.807,2232.673,2325.931,2326.342
+AUTO01,1,main,0,6,5,1,room_A_hrtf2,room_A_hrtf2,,,A,2,plaus,slider,plaus,24.6573,,100.527,0.642,1,1,2376.637,2377.124,2477.009,2477.651
+AUTO01,1,main,0,7,6,2,room_B_hrtf2_saqi,room_B_hrtf2,,,B,2,saqi,multiAttribute,tone_color,-2.2271,,143.012,50.060,1,1,2484.187,2485.093,2578.045,2628.105
+AUTO01,1,main,0,7,6,2,room_B_hrtf2_saqi,room_B_hrtf2,,,B,2,saqi,multiAttribute,source_width,1.4404,,143.012,50.060,1,1,2484.187,2485.093,2578.045,2628.105
+AUTO01,1,main,0,7,6,2,room_B_hrtf2_saqi,room_B_hrtf2,,,B,2,saqi,multiAttribute,distance,1.4844,,143.012,50.060,1,1,2484.187,2485.093,2578.045,2628.105
+AUTO01,1,main,0,8,7,1,room_A_hrtf1,room_A_hrtf1,,,A,1,plaus,slider,plaus,50.108,,143.418,50.144,1,1,2634.319,2635.057,2728.331,2778.475
+AUTO01,1,main,0,9,8,2,room_A_hrtf2,room_A_hrtf2,,,A,2,plaus,slider,plaus,30.6171,,143.945,50.006,1,1,2784.994,2785.604,2879.543,2929.549

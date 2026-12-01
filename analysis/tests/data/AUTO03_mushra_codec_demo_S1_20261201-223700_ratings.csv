@@ -1,0 +1,11 @@
+participant,session,block,training,trial_index,index_in_block,repetition,trial_id,stimulus,role,position,condition_item,condition_codec,scale,scale_type,item,value,value_label,rt_ms,rt_offset_ms,n_plays,n_plays_total,t_trial_on,t_stim_on,t_stim_off,t_response
+AUTO03,1,main,0,1,1,1,speech,speech_codecB,condition,1,speech,B,mushra,mushra,A,35.8921,,12156.106,10148.994,1,6,711.086,759.317,2766.428,12915.423
+AUTO03,1,main,0,1,1,1,speech,speech_lp70,anchor,2,speech,lp70,mushra,mushra,B,14.1387,,12156.106,10148.994,1,6,711.086,759.317,2766.428,12915.423
+AUTO03,1,main,0,1,1,1,speech,speech_lp35,anchor,3,speech,lp35,mushra,mushra,C,9.3268,,12156.106,10148.994,1,6,711.086,759.317,2766.428,12915.423
+AUTO03,1,main,0,1,1,1,speech,speech_ref,reference,4,speech,ref,mushra,mushra,D,92.8499,,12156.106,10148.994,1,6,711.086,759.317,2766.428,12915.423
+AUTO03,1,main,0,1,1,1,speech,speech_codecA,condition,5,speech,A,mushra,mushra,E,89.1855,,12156.106,10148.994,1,6,711.086,759.317,2766.428,12915.423
+AUTO03,1,main,0,2,2,1,castanets,castanets_codecA,condition,1,castanets,A,mushra,mushra,A,29.2582,,12170.688,10152.471,1,6,12932.624,12967.691,14985.908,25138.379
+AUTO03,1,main,0,2,2,1,castanets,castanets_lp70,anchor,2,castanets,lp70,mushra,mushra,B,27.0949,,12170.688,10152.471,1,6,12932.624,12967.691,14985.908,25138.379
+AUTO03,1,main,0,2,2,1,castanets,castanets_lp35,anchor,3,castanets,lp35,mushra,mushra,C,21.9895,,12170.688,10152.471,1,6,12932.624,12967.691,14985.908,25138.379
+AUTO03,1,main,0,2,2,1,castanets,castanets_codecB,condition,4,castanets,B,mushra,mushra,D,78.6736,,12170.688,10152.471,1,6,12932.624,12967.691,14985.908,25138.379
+AUTO03,1,main,0,2,2,1,castanets,castanets_ref,reference,5,castanets,ref,mushra,mushra,E,95.7612,,12170.688,10152.471,1,6,12932.624,12967.691,14985.908,25138.379
